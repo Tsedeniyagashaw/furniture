@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+
+@theme {
+    --font-inter:  "Inter", sans-serif;
+}
+
+.banner_slide_item{
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center;
+    gap:7.5rem;
+}
+
+.banner_image{
+    position: relative;
+}
+
+.banner_image:before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+   max-width: 747px;
+
+    width: 100%;
+    min-height: 747px;
+    height: 100%;
+    background: rgba(165, 160, 166, 0.3);
+    border-radius: 100%;
+    backdrop-filter: blur(4px);
+    z-index: -1;
+
+}
+
+.slider_container > .slick-slider > .slick-dots {
+    position: absolute;
+    bottom: 100px !important;
+    display: block;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-align: center;
+}
+
+.slider_container > .slick-slider > .slick-dots li button:before {
+    font-family: 'slick';
+    font-size: 22px !important;
+    line-height: 20px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 20px;
+    height: 20px;
+    content: '•';
+    text-align: center;
+    opacity: .25;
+    color: black;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* .slider_container > .slick-slider > .slick-dots > li.slick-active button:before { */
+ /* color: rgb(130, 89, 0) !important;} */
+
+
+
+.slider_container > .slick-slider > .slick-prev:before,
+ .slider_container > .slick-slider > .slick-next:before {
+    font-family: 'slick';
+    font-size: 52px !important;
+    line-height: 1;
+    opacity: .75;
+    color: white;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: rgb(130, 78, 0) !important;
+}
+
+.slider_container > .slick-slider > .slick-prev,
+.slider_container > .slick-slider > .slick-next {
+   z-index: 5 !important;
+}
+.slick-prev {
+   left: -95px !important;
+}
+.slick-next {
+   right: -95px  !important;
+}
+.delivery_component{
+    margin-top: -4rem;
+    position: relative;
+    z-index: 5;
+
+}
+
+
+ .slick-dots li.slick-active button:before {
+    color: #b88700 !important;
+    
+}
