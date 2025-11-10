@@ -134,7 +134,7 @@ const Clients = () => {
         ))}
       </div>
       <div className="text-center mt-12">
-        <button className="bg-yellow-600 text-white px-8 py-3 rounded-lg font-medium hover:bg-indigo-700 transition-all duration-300">
+        <button className="bg-yellow-600 text-white px-8 py-3 rounded-lg font-medium hover:bg-yellow-700 transition-all duration-300">
           Join Our Happy Customers
         </button>
       </div>

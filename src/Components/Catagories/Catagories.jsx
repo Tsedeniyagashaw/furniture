@@ -9,37 +9,37 @@ const Categories = () => {
     {
       title: "Library Stool",
       products: "568 products",
-      image: "/public/images/Frame 48096216.png",
+      image: "/images/Frame 48096216.png",
       gradient: "from-blue-500/50 to-purple-600/50",
     },
     {
       title: "Modern Chair",
       products: "421 products",
-      image: "/public/images/Frame 48096217.png",
+      image: "/images/Frame 48096217.png",
       gradient: "from-emerald-500/50 to-teal-600/50",
     },
     {
       title: "Office Table",
       products: "312 products",
-      image: "/public/images/Frame 48096219.png",
+      image: "/images/Frame 48096219.png",
       gradient: "from-orange-500/50 to-red-500/50",
     },
     {
       title: "Sofa & Couch",
       products: "276 products",
-      image: "/public/images/Frame 48096219.png",
+      image: "/images/Frame 48096219.png",
       gradient: "from-violet-500/50 to-indigo-600/50",
     },
     {
       title: "Dining Set",
       products: "189 products",
-      image: "/public/images/Frame 48096216.png",
+      image: "/images/Frame 48096216.png",
       gradient: "from-rose-500/50 to-pink-600/50",
     },
     {
       title: "Bookshelf",
       products: "234 products",
-      image: "/public/images/Frame 48096217.png",
+      image: "/images/Frame 48096217.png",
       gradient: "from-amber-500/50 to-yellow-600/50",
     },
   ];

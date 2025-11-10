@@ -24,7 +24,7 @@ const Banner = () => {
           <div className="flex-1 flex items-center justify-center lg:justify-end">
             <div className="relative max-w-lg w-full">
               <img 
-                src="/public/images/ornament.png" 
+                src="/images/ornament.png" 
                 alt="Modern Chair Design"  
                 className="w-full h-auto object-contain transform hover:scale-105 transition-transform duration-500"
               />
